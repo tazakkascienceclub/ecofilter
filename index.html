@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Eco Filter – Eco Friendly Water Purification (Tazakka)</title>
+<meta name="description" content="Eco Filter: sistem pemurnian air ramah lingkungan dengan media alami bertahap dan pemantauan kekeruhan ESP32 + LoRa, KMI Pondok Modern Tazakka.">
+<link rel="icon" href="assets/logo.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&family=Sora:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/article.css">
+<link rel="stylesheet" href="css/team.css">
+<link rel="stylesheet" href="css/inst.css">
+<link rel="stylesheet" href="css/gallery.css">
+<link rel="stylesheet" href="css/dash.css">
+<link rel="stylesheet" href="css/backend.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Lompat ke konten</a>
+
+<header class="hd" id="hd">
+  <a class="brand" href="#beranda" aria-label="Eco Filter">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3C16 3 6 14.2 6 20.5a10 10 0 0 0 20 0C26 14.2 16 3 16 3Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10.5 21.5c1.6 2.7 4.2 3.8 7 3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-name">Eco Filter</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Menu">
+    <a href="#beranda" data-route="beranda" data-i18n="nav.home">Beranda</a>
+    <a href="#artikel" data-route="artikel" data-i18n="nav.article">Artikel</a>
+    <a href="#tim" data-route="tim" data-i18n="nav.team">Tim Peneliti</a>
+    <a href="#institusi" data-route="institusi" data-i18n="nav.inst">Institusi</a>
+    <a href="#galeri" data-route="galeri" data-i18n="nav.gallery">Galeri</a>
+    <a href="#dashboard" data-route="dashboard" data-i18n="nav.dash">Dashboard</a>
+    <a href="#testimoni" data-route="testimoni" data-i18n="nav.testi">Testimoni</a>
+  </nav>
+  <div class="ctrl">
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+    </div>
+    <button type="button" class="ico" id="themeBtn" aria-label="Theme" data-i18n-aria="theme">
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <button type="button" class="ico burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="view" id="v-beranda" data-view="beranda"></section>
+  <section class="view" id="v-artikel" data-view="artikel" hidden></section>
+  <section class="view" id="v-tim" data-view="tim" hidden></section>
+  <section class="view" id="v-institusi" data-view="institusi" hidden></section>
+  <section class="view" id="v-galeri" data-view="galeri" hidden></section>
+  <section class="view" id="v-dashboard" data-view="dashboard" hidden></section>
+  <section class="view" id="v-testimoni" data-view="testimoni" hidden></section>
+</main>
+
+<footer class="ft">
+  <span data-i18n="foot">KMI Pondok Modern Tazakka · 2026</span>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true">
+  <button type="button" class="lb-x" id="lbX" aria-label="Close">×</button>
+  <button type="button" class="lb-n lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <figure class="lb-f"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-n lb-next" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<script>document.documentElement.classList.add('js');</script>
+<script src="js/i18n.js"></script>
+<script src="js/lang-id.js"></script>
+<script src="js/lang-en.js"></script>
+<script src="js/lang-ar.js"></script>
+<script src="js/art-id.js"></script>
+<script src="js/art-en.js"></script>
+<script src="js/art-ar.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/home.js"></script>
+<script src="js/article.js"></script>
+<script src="js/team.js"></script>
+<script src="js/inst.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/backend.js"></script>
+<script src="js/uji.js"></script>
+<script src="js/dash.js"></script>
+<script src="js/testimoni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

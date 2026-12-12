@@ -1,0 +1,29 @@
+/* Testimoni + hasil uji pengunjung (Supabase) */
+.ts-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:28px;align-items:start;padding-top:8px}
+@media (max-width:860px){.ts-grid{grid-template-columns:1fr}}
+.ts-form label,.skform label{display:grid;gap:6px;margin-bottom:14px;font-size:.92rem;font-weight:500}
+.ts-form input,.ts-form textarea,.skform input{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;width:100%}
+.ts-form textarea{resize:vertical;min-height:120px}
+.ts-form input:focus,.ts-form textarea:focus,.skform input:focus{outline:2px solid var(--main);outline-offset:1px}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.tout{min-height:1.4em;margin:10px 0;font-size:.9rem}
+.tout.good{color:var(--good)}.tout.bad{color:var(--bad)}
+.ts-list{display:grid;gap:16px}
+.ts-card .ts-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.ts-card .ts-h small{display:block;color:var(--mut);font-size:.82rem}
+.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--main);color:var(--main-ink);font:700 1.05rem var(--ff);flex:none}
+.ts-card blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.uji{margin-top:40px}
+.skform{display:grid;grid-template-columns:1fr 1fr auto;gap:0 16px;align-items:end;margin:18px 0 24px}
+.skform .btn{margin-bottom:14px}
+.skform p{grid-column:1/-1;margin:0}
+@media (max-width:760px){.skform{grid-template-columns:1fr}}
+.sklist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.skc{display:flex;flex-direction:column;gap:10px}
+.skh b{display:block;font-family:var(--ff);overflow-wrap:anywhere}
+.skh small{color:var(--mut);font-size:.82rem}
+.skc dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.skc dt{font-size:.75rem;color:var(--mut)}
+.skc dd{margin:0;font-weight:700}
+.skc dd.good{color:var(--good)}.skc dd.bad{color:var(--bad)}
+.skc .btn{align-self:flex-start;margin-top:auto}

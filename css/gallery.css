@@ -1,0 +1,11 @@
+.chips,.presets{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.chip{border:1px solid var(--line);background:var(--card);padding:7px 16px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--mut);transition:.2s}
+.chip:hover{color:var(--tx);background:var(--card2)}
+.chip[aria-pressed=true]{background:var(--main);color:var(--main-ink);border-color:var(--main)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.gi{display:flex;flex-direction:column;gap:0;padding:0;text-align:start;border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden;transition:transform .25s,box-shadow .25s;cursor:zoom-in}
+.gi:hover{transform:translateY(-3px);box-shadow:0 14px 34px var(--glow)}
+.gi-img{display:grid;place-items:center;background:#fff;aspect-ratio:16/10;overflow:hidden}
+.gi-img img{width:100%;height:100%;object-fit:contain}
+.gi.sq .gi-img img{width:auto;height:82%}
+.gi-cap{padding:14px 16px;font-size:.9rem;line-height:1.45;color:var(--tx)}
