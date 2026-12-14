@@ -30,8 +30,11 @@ html[lang=ar] .lbl{letter-spacing:0;font-size:1rem}
 .pr-sep{opacity:.5}
 .pr-bio{margin:.7em 0 .1em;color:#c7daf2;font-size:.92rem;line-height:1.55;display:grid;gap:4px}
 .pr-bio div{display:flex;gap:10px}
-.pr-bio dt{min-width:4.5em;color:#8fb0d6;font-weight:600}
+.pr-bio dt{min-width:5.6em;color:#8fb0d6;font-weight:600}
 .pr-bio dd{margin:0;color:#e6f0ff}
+.pr-bio div[hidden]{display:none}
+.pr-bio a{color:var(--ac);text-decoration:none;font-weight:600}
+.pr-bio a:hover{text-decoration:underline}
 .stage .badge{background:rgba(252,211,77,.12);color:#fcd34d;border-color:#fcd34d}
 
 .figwrap{grid-column:2;grid-row:1;align-self:end;justify-self:center;display:flex;align-items:flex-end;z-index:2;padding-top:20px;min-width:0}

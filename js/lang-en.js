@@ -32,7 +32,7 @@ L.dict.en={
 'team.eyebrow':'Research Team','team.title':'Starting line-up','team.lead':'The six authors appear one after another, 6 seconds each. Use the buttons, thumbnails or keyboard arrows.',
 'team.label':'Author','team.role':'Paper author','team.inst':'KMI Pondok Modern Tazakka',
 'video.eyebrow':'Presentation Video','video.title':'I2ASPO Water Research','video.lead':'A slide-video summary of the Eco Filter research for I2ASPO: the problem, objectives, IoT monitoring system, sustainability and references.','video.cap':'42 seconds · no sound','video.dl':'Download video (MP4, 8.7 MB)',
-'team.from':'From','team.hobby':'Hobby',
+'team.from':'From','team.hobby':'Hobby','team.ig':'Instagram',
 'team.prev':'Previous','team.next':'Next','team.pause':'Pause','team.play':'Play','team.pick':'Choose a team member','team.fb':'The video is shown in a plain frame because WebGL is not available.',
 
 'inst.eyebrow':'Institution','inst.title':'KMI Pondok Modern Tazakka',

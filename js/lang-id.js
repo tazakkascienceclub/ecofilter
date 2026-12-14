@@ -32,7 +32,7 @@ L.dict.id={
 'team.eyebrow':'Tim Peneliti','team.title':'Starting line-up','team.lead':'Enam penyusun makalah tampil bergantian, masing-masing 6 detik. Gunakan tombol, thumbnail, atau panah keyboard.',
 'team.label':'Penyusun','team.role':'Penyusun makalah','team.inst':'KMI Pondok Modern Tazakka',
 'video.eyebrow':'Video Presentasi','video.title':'I2ASPO Water Research','video.lead':'Ringkasan penelitian Eco Filter dalam bentuk slide video untuk I2ASPO: masalah, tujuan, sistem pemantauan IoT, keberlanjutan, dan referensi.','video.cap':'Durasi 42 detik · tanpa suara','video.dl':'Unduh video (MP4, 8,7 MB)',
-'team.from':'Asal','team.hobby':'Hobi',
+'team.from':'Asal','team.hobby':'Hobi','team.ig':'Instagram',
 'team.prev':'Sebelumnya','team.next':'Berikutnya','team.pause':'Jeda','team.play':'Putar','team.pick':'Pilih anggota tim','team.fb':'Video ditampilkan dalam bingkai biasa karena WebGL tidak tersedia.',
 
 'inst.eyebrow':'Institusi','inst.title':'KMI Pondok Modern Tazakka',

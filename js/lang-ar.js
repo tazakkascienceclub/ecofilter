@@ -32,7 +32,7 @@ L.dict.ar={
 'team.eyebrow':'فريق الباحثين','team.title':'التشكيلة الأساسية','team.lead':'يظهر الباحثون الستة تباعًا، ولكل منهم 6 ثوانٍ. استخدم الأزرار أو الصور المصغّرة أو أسهم لوحة المفاتيح.',
 'team.label':'مُعِدّ','team.role':'معدّ البحث','team.inst':'KMI Pondok Modern Tazakka',
 'video.eyebrow':'فيديو العرض','video.title':'I2ASPO Water Research','video.lead':'ملخّص لبحث Eco Filter في شكل شرائح مصوّرة لمسابقة I2ASPO: المشكلة، والأهداف، ونظام المراقبة عبر إنترنت الأشياء، والاستدامة، والمراجع.','video.cap':'المدة 42 ثانية · بدون صوت','video.dl':'تنزيل الفيديو (MP4، 8.7 ميغابايت)',
-'team.from':'من','team.hobby':'الهواية',
+'team.from':'من','team.hobby':'الهواية','team.ig':'إنستغرام',
 'team.prev':'السابق','team.next':'التالي','team.pause':'إيقاف مؤقت','team.play':'تشغيل','team.pick':'اختر عضو الفريق','team.fb':'يُعرض الفيديو في إطار عادي لأن WebGL غير متاح.',
 
 'inst.eyebrow':'المؤسسة','inst.title':'KMI Pondok Modern Tazakka',

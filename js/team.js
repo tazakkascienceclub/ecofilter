@@ -1,19 +1,19 @@
 /* Research team: "starting line-up" stage. Transparent video = colour (top half) + mask (bottom half) in one MP4, composited in WebGL. */
 (function(){
   var DUR=6000;
-  /* Short profiles from "Biodata tim 7" (asal + hobi). Contact details are deliberately not shown. */
+  /* Short profiles from "Biodata tim 7" (asal, hobi, Instagram). */
   var M=[
-    {k:'ladzuardi',f:'Ladzuardi Tsaqif El',l:'Shirazy',c:'#4fc3f7',a:'rise',
+    {k:'ladzuardi',ig:'rzyy_tsqf',f:'Ladzuardi Tsaqif El',l:'Shirazy',c:'#4fc3f7',a:'rise',
       from:{id:'Banjarnegara',en:'Banjarnegara',ar:'بانجارنيغارا'},hobby:{id:'Mendengarkan musik',en:'Listening to music',ar:'الاستماع إلى الموسيقى'}},
-    {k:'ubaidillah',f:'Afif',l:'Ubaidillah',c:'#a5b4fc',a:'flip',
+    {k:'ubaidillah',ig:'aaaapippppp',f:'Afif',l:'Ubaidillah',c:'#a5b4fc',a:'flip',
       from:{id:'Karawang',en:'Karawang',ar:'كاراوانغ'},hobby:{id:'Olahraga',en:'Sports',ar:'الرياضة'}},
-    {k:'ayman',f:'Ayman Damar',l:'Panuntun',c:'#5eead4',a:'slide',
+    {k:'ayman',ig:'',f:'Ayman Damar',l:'Panuntun',c:'#5eead4',a:'slide',
       from:{id:'Pekalongan',en:'Pekalongan',ar:'بيكالونغان'},hobby:{id:'Jalan-jalan',en:'Travelling',ar:'التنزّه والرحلات'}},
-    {k:'zikry',f:'Zikry Ahmad El',l:'Mujitaba',c:'#fcd34d',a:'reveal',
+    {k:'zikry',ig:'zishimur4',f:'Zikry Ahmad El',l:'Mujitaba',c:'#fcd34d',a:'reveal',
       from:{id:'Jakarta Pusat',en:'Central Jakarta',ar:'جاكرتا الوسطى'},hobby:{id:'Memasak',en:'Cooking',ar:'الطبخ'}},
-    {k:'zhafran',f:'Zhafran Aufa',l:'Kenzie',c:'#f9a8d4',a:'flicker',
+    {k:'zhafran',ig:'zhafraaauf',f:'Zhafran Aufa',l:'Kenzie',c:'#f9a8d4',a:'flicker',
       from:{id:'Semarang',en:'Semarang',ar:'سمارانغ'},hobby:{id:'Menggambar',en:'Drawing',ar:'الرسم'}},
-    {k:'nurkholis',f:'Nur',l:'Kholis',c:'#86efac',a:'drop',
+    {k:'nurkholis',ig:'nurkholis',f:'Nur',l:'Kholis',c:'#86efac',a:'drop',
       from:{id:'Gresik',en:'Gresik',ar:'غريسيك'},hobby:{id:'Jalan-jalan',en:'Travelling',ar:'التنزّه والرحلات'}}
   ];  var S={i:0,built:false,active:false,paused:false,elapsed:0,last:0,raf:0,gl:null,tex:null,ready:false,vfc:0,dust:[],dctx:null};
   var $=function(id){return document.getElementById(id);};
@@ -32,7 +32,7 @@
           '<div class="nm"><span class="first" id="tFirst"></span><span class="last" id="tLast"></span></div>'+
           '<div class="profile">'+
             '<div class="pr-top"><span class="pr-role" data-i18n="team.role"></span><span class="pr-sep">·</span><span class="pr-inst" data-i18n="team.inst"></span></div>'+
-            '<dl class="pr-bio"><div><dt data-i18n="team.from"></dt><dd id="tFrom"></dd></div><div><dt data-i18n="team.hobby"></dt><dd id="tHobby"></dd></div></dl>'+
+            '<dl class="pr-bio"><div><dt data-i18n="team.from"></dt><dd id="tFrom"></dd></div><div><dt data-i18n="team.hobby"></dt><dd id="tHobby"></dd></div><div id="tIgRow"><dt data-i18n="team.ig"></dt><dd><a id="tIg" target="_blank" rel="noopener" dir="ltr"></a></dd></div></dl>'+
           '</div>'+
         '</div>'+
         '<div class="figwrap"><div class="figure" id="figure"><div class="fig-in" id="figIn">'+
@@ -143,6 +143,7 @@
   }
   function prof(){
     var m=M[S.i];$('tFrom').textContent=m.from[L.cur]||m.from.id;$('tHobby').textContent=m.hobby[L.cur]||m.hobby.id;
+    $('tIgRow').hidden=!m.ig;if(m.ig){$('tIg').textContent='@'+m.ig;$('tIg').href='https://www.instagram.com/'+m.ig+'/';}
   }
   function togglePause(){
     S.paused=!S.paused;var v=$('vid');
