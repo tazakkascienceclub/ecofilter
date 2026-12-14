@@ -1,6 +1,6 @@
 # Eco Filter (ecofilter.scientaz.id)
 
-Situs tiga bahasa (Indonesia, Inggris, Arab) untuk makalah penelitian "Eco Friendly Water Purification System Using Multi Stage Natural Media for Sustainable Boarding School Water Management", KMI Pondok Modern Tazakka. Berisi Beranda, Artikel (12 halaman + PDF), Tim Peneliti (video), Institusi, Galeri, Dashboard dengan grafik dan kalkulator, serta Testimoni.
+Situs tiga bahasa (Indonesia, Inggris, Arab) untuk makalah penelitian "Eco Friendly Water Purification System Using Multi Stage Natural Media for Sustainable Boarding School Water Management", KMI Pondok Modern Tazakka. Berisi Beranda, Artikel (12 halaman + PDF), Video Presentasi (`assets/video/presentasi.mp4`), Tim Peneliti (video + profil singkat dari biodata tim), Institusi, Galeri, Dashboard dengan grafik dan kalkulator, serta Testimoni.
 
 Situs statis (HTML, CSS, JavaScript) tanpa proses build. Dipublikasikan dengan GitHub Pages (branch `main`, folder root) di domain `ecofilter.scientaz.id` (lihat `CNAME`).
 

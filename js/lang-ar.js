@@ -2,7 +2,7 @@ L.dict.ar={
 'title':'Eco Filter – نظام تنقية مياه صديق للبيئة | KMI Pondok Modern Tazakka',
 'skip':'انتقل إلى المحتوى','theme':'تبديل السمة',
 'foot':'KMI Pondok Modern Tazakka · 2026 · البحث الكامل من إعداد فريق الباحثين',
-'nav.home':'الرئيسية','nav.article':'المقال','nav.team':'فريق الباحثين','nav.inst':'المؤسسة','nav.gallery':'المعرض','nav.testi':'الشهادات','nav.dash':'لوحة البيانات',
+'nav.home':'الرئيسية','nav.video':'فيديو العرض','nav.article':'المقال','nav.team':'فريق الباحثين','nav.inst':'المؤسسة','nav.gallery':'المعرض','nav.testi':'الشهادات','nav.dash':'لوحة البيانات',
 
 'home.eyebrow':'البحث الكامل · KMI Pondok Modern Tazakka · 2026',
 'home.title':'Eco Friendly Water Purification System Using Multi Stage Natural Media for Sustainable Boarding School Water Management',
@@ -31,8 +31,9 @@ L.dict.ar={
 
 'team.eyebrow':'فريق الباحثين','team.title':'التشكيلة الأساسية','team.lead':'يظهر الباحثون الستة تباعًا، ولكل منهم 6 ثوانٍ. استخدم الأزرار أو الصور المصغّرة أو أسهم لوحة المفاتيح.',
 'team.label':'مُعِدّ','team.role':'معدّ البحث','team.inst':'KMI Pondok Modern Tazakka',
-'team.bio':'لم يُكتب بعدُ تعريف موجز بهذا العضو. استبدله بجملة أو جملتين عن دوره واهتماماته البحثية.',
-'team.ph':'نص بديل','team.prev':'السابق','team.next':'التالي','team.pause':'إيقاف مؤقت','team.play':'تشغيل','team.pick':'اختر عضو الفريق','team.fb':'يُعرض الفيديو في إطار عادي لأن WebGL غير متاح.',
+'video.eyebrow':'فيديو العرض','video.title':'I2ASPO Water Research','video.lead':'ملخّص لبحث Eco Filter في شكل شرائح مصوّرة لمسابقة I2ASPO: المشكلة، والأهداف، ونظام المراقبة عبر إنترنت الأشياء، والاستدامة، والمراجع.','video.cap':'المدة 42 ثانية · بدون صوت','video.dl':'تنزيل الفيديو (MP4، 8.7 ميغابايت)',
+'team.from':'من','team.hobby':'الهواية',
+'team.prev':'السابق','team.next':'التالي','team.pause':'إيقاف مؤقت','team.play':'تشغيل','team.pick':'اختر عضو الفريق','team.fb':'يُعرض الفيديو في إطار عادي لأن WebGL غير متاح.',
 
 'inst.eyebrow':'المؤسسة','inst.title':'KMI Pondok Modern Tazakka',
 'inst.sum':'Pondok Modern Tazakka معهد إسلامي داخلي في Batang بجاوة الوسطى. يعرض بوابته الرسمية معلومات عن التعليم والأخبار والتسجيل للطلاب الجدد وبرامج LAZIS والوقف، ويركّز على تكوين شخصية المؤمن المسلم المستندة إلى قيم Panca Jiwa.',

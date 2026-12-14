@@ -2,7 +2,7 @@ L.dict.en={
 'title':'Eco Filter – Eco Friendly Water Purification System | KMI Pondok Modern Tazakka',
 'skip':'Skip to content','theme':'Toggle theme',
 'foot':'KMI Pondok Modern Tazakka · 2026 · Full paper by the authoring team',
-'nav.home':'Home','nav.article':'Article','nav.team':'Research Team','nav.inst':'Institution','nav.gallery':'Gallery','nav.testi':'Testimonials','nav.dash':'Dashboard',
+'nav.home':'Home','nav.video':'Presentation Video','nav.article':'Article','nav.team':'Research Team','nav.inst':'Institution','nav.gallery':'Gallery','nav.testi':'Testimonials','nav.dash':'Dashboard',
 
 'home.eyebrow':'Full paper · KMI Pondok Modern Tazakka · 2026',
 'home.title':'Eco Friendly Water Purification System Using Multi Stage Natural Media for Sustainable Boarding School Water Management',
@@ -31,8 +31,9 @@ L.dict.en={
 
 'team.eyebrow':'Research Team','team.title':'Starting line-up','team.lead':'The six authors appear one after another, 6 seconds each. Use the buttons, thumbnails or keyboard arrows.',
 'team.label':'Author','team.role':'Paper author','team.inst':'KMI Pondok Modern Tazakka',
-'team.bio':'This member’s short profile has not been filled in yet. Replace it with one or two sentences about their role and research interests.',
-'team.ph':'Placeholder text','team.prev':'Previous','team.next':'Next','team.pause':'Pause','team.play':'Play','team.pick':'Choose a team member','team.fb':'The video is shown in a plain frame because WebGL is not available.',
+'video.eyebrow':'Presentation Video','video.title':'I2ASPO Water Research','video.lead':'A slide-video summary of the Eco Filter research for I2ASPO: the problem, objectives, IoT monitoring system, sustainability and references.','video.cap':'42 seconds · no sound','video.dl':'Download video (MP4, 8.7 MB)',
+'team.from':'From','team.hobby':'Hobby',
+'team.prev':'Previous','team.next':'Next','team.pause':'Pause','team.play':'Play','team.pick':'Choose a team member','team.fb':'The video is shown in a plain frame because WebGL is not available.',
 
 'inst.eyebrow':'Institution','inst.title':'KMI Pondok Modern Tazakka',
 'inst.sum':'Pondok Modern Tazakka is an Islamic boarding school in Batang, Central Java. Its official portal covers education, news, new-student admission and the LAZIS and Wakaf programmes, and stresses forming a faithful Muslim character grounded in the Panca Jiwa values.',

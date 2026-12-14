@@ -2,7 +2,7 @@ L.dict.id={
 'title':'Eco Filter – Sistem Pemurnian Air Ramah Lingkungan | KMI Pondok Modern Tazakka',
 'skip':'Lompat ke konten','theme':'Ganti tema',
 'foot':'KMI Pondok Modern Tazakka · 2026 · Makalah lengkap karya tim penyusun',
-'nav.home':'Beranda','nav.article':'Artikel','nav.team':'Tim Peneliti','nav.inst':'Institusi','nav.gallery':'Galeri','nav.testi':'Testimoni','nav.dash':'Dashboard',
+'nav.home':'Beranda','nav.video':'Video Presentasi','nav.article':'Artikel','nav.team':'Tim Peneliti','nav.inst':'Institusi','nav.gallery':'Galeri','nav.testi':'Testimoni','nav.dash':'Dashboard',
 
 'home.eyebrow':'Makalah lengkap · KMI Pondok Modern Tazakka · 2026',
 'home.title':'Eco Friendly Water Purification System Using Multi Stage Natural Media for Sustainable Boarding School Water Management',
@@ -31,8 +31,9 @@ L.dict.id={
 
 'team.eyebrow':'Tim Peneliti','team.title':'Starting line-up','team.lead':'Enam penyusun makalah tampil bergantian, masing-masing 6 detik. Gunakan tombol, thumbnail, atau panah keyboard.',
 'team.label':'Penyusun','team.role':'Penyusun makalah','team.inst':'KMI Pondok Modern Tazakka',
-'team.bio':'Profil singkat anggota ini belum diisi. Ganti dengan satu atau dua kalimat tentang peran dan minat penelitiannya.',
-'team.ph':'Teks pengganti','team.prev':'Sebelumnya','team.next':'Berikutnya','team.pause':'Jeda','team.play':'Putar','team.pick':'Pilih anggota tim','team.fb':'Video ditampilkan dalam bingkai biasa karena WebGL tidak tersedia.',
+'video.eyebrow':'Video Presentasi','video.title':'I2ASPO Water Research','video.lead':'Ringkasan penelitian Eco Filter dalam bentuk slide video untuk I2ASPO: masalah, tujuan, sistem pemantauan IoT, keberlanjutan, dan referensi.','video.cap':'Durasi 42 detik · tanpa suara','video.dl':'Unduh video (MP4, 8,7 MB)',
+'team.from':'Asal','team.hobby':'Hobi',
+'team.prev':'Sebelumnya','team.next':'Berikutnya','team.pause':'Jeda','team.play':'Putar','team.pick':'Pilih anggota tim','team.fb':'Video ditampilkan dalam bingkai biasa karena WebGL tidak tersedia.',
 
 'inst.eyebrow':'Institusi','inst.title':'KMI Pondok Modern Tazakka',
 'inst.sum':'Pondok Modern Tazakka adalah pesantren di Batang, Jawa Tengah. Portal resminya memuat informasi pendidikan, berita, pendaftaran santri baru, serta program LAZIS dan Wakaf, dan menekankan pembentukan pribadi mukmin muslim yang berlandaskan Panca Jiwa.',
